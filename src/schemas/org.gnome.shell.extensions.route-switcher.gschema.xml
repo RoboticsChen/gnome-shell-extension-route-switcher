@@ -1,0 +1,12 @@
+<schemalist>
+  <schema id="org.gnome.shell.extensions.route-switcher" path="/org/gnome/shell/extensions/route-switcher/">
+    <key name="mode" type="s">
+      <default>'system'</default>
+      <summary>系统默认 (system)、自动 (auto) 或指定网卡 (device:接口名)</summary>
+    </key>
+    <key name="sites" type="a(bsu)">
+      <default>[(true, 'baidu.com', 1), (true, 'google.com', 1)]</default>
+      <summary>参与测速的网页：是否启用、域名或完整网址、相对权重</summary>
+    </key>
+  </schema>
+</schemalist>

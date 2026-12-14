@@ -1,0 +1,9 @@
+{
+  "uuid": "route-switcher@local",
+  "name": "默认路由切换",
+  "description": "在快速设置中选择默认网卡，或按自定义网页的加权响应时间自动切换。测速通过各网卡直连目标网站，需安装 NetworkManager 和 curl。",
+  "url": "https://github.com/RoboticsChen/gnome-shell-extension-route-switcher",
+  "shell-version": ["50"],
+  "settings-schema": "org.gnome.shell.extensions.route-switcher",
+  "version": 4
+}
